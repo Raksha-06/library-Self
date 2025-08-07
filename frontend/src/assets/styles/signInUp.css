@@ -1,0 +1,59 @@
+* {
+  line-height: 1.5;
+  font-size: 20px;
+}
+
+.sigUpOpt {
+  font-size: 18px;
+}
+.signIn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.Form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.Form input {
+  padding-top: 3px;
+  color: #ffffdf;
+  border: none;
+  outline: none;
+  background-color: #7b5738;
+  border-bottom: 2px solid transparent;
+}
+
+.Form input::placeholder {
+  color: #e8e0e0;
+  font-size: 20px;
+}
+
+.Form input:focus,
+.signInForm input:hover {
+  border: none;
+  background-color: #9b714e;
+  border-bottom: 2px solid #ffffdf;
+  font-size: 20px;
+}
+
+.checkBox input {
+  accent-color: #2b3be3;
+}
+.sigupTxt {
+  color: #ffff00;
+}
+.sigupTxt:hover {
+  color: #fdd6c3;
+}
+.signUp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding-bottom: 20px;
+}

@@ -1,0 +1,14 @@
+.filter-options {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  font-size: 18px;
+}
+
+.react-select__option {
+  background-color: rgb(2, 40, 40);
+}
+
+.react-select__menu {
+  background-color: rgb(6, 8, 74);
+}

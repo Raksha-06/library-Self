@@ -1,0 +1,26 @@
+{
+    "title":"1984",
+    "author":"George Orwell",
+    "publication":"Secker & Weburg",
+    "yrPublish":1949,
+    "genre":"Dystopian",
+    "description":"A chilling prophercy about the future of totalitarianism and surveillance,",
+    "stock":26,
+    "imageUrl":"ff",
+    "isbn":"9780451524935",
+    "rentalStatus":"yes",
+    "rentalAmountPerDay":1
+}
+
+{
+    "id":"001",
+    "name":"raksha",
+    "emailId":"raksha@123@gmail.com",
+    "post":"owner",
+    "password":"welcome@123",
+    "passwordConfirm":"welcome@123"
+}
+
+
+
+////jwt token-><Header>.<Payload>.<Signature>

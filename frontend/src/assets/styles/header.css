@@ -1,0 +1,74 @@
+#logoFix {
+  width: 150px;
+  height: auto;
+  max-width: 100%;
+}
+.nav-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.nav-wrapper img {
+  width: 150px;
+  height: auto;
+  max-width: 100%;
+}
+
+/* Navigation links container */
+.homeNav {
+  display: flex;
+  justify-content: space-evenly; /* Ensures that navigation links are evenly spaced */
+  flex-grow: 1; /* Makes the homeNav container grow to take up available space */
+  gap: 25px; /* Spacing between each navigation link */
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  list-style-type: none;
+  padding-top: 20px;
+}
+li:hover {
+  color: rgb(35, 33, 33);
+}
+a {
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  /* background-color: #9b714e; */
+  background-color:#986943;
+  
+}
+body {
+  padding-top: 80px;
+}
+
+.searchbar-dashBoard {
+  border-radius: 15px;
+  margin-left: 2px;
+}
+
+input {
+  padding-top: 3px;
+  padding-left: 20px;
+  color: #ffffdf;
+  border: none;
+  outline: none;
+  background-color: #7b5738;
+  border-bottom: 2px solid transparent;
+}
+
+input::placeholder {
+  color: #e8e0e0;
+  font-size: 20px;
+}

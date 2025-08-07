@@ -1,0 +1,126 @@
+body {
+  /* font-family: "Arial", sans-serif;
+  background-color: #f7f7f7; */
+  /* color: #333; */
+}
+
+/* Layout styles */
+.profile-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  /* background-color: #982727; */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-content h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #ffffdf;
+  margin-bottom: 1.5rem;
+}
+
+.profile-content-unchangable,
+.profile-content-changable {
+  margin-bottom: 2rem;
+}
+
+.profile-content-unchangable .profile-content,
+.profile-content-changable .profile-content {
+  display: flex;
+  /* justify-content: space-between; */
+  margin-bottom: 1.5rem;
+}
+
+.profile-content p {
+  font-size: 1rem;
+  color: #ffffdf;
+  margin-bottom: 0.5rem;
+}
+
+.profile-contontent-value {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Input fields */
+.input,
+.profile-content-unchangable .profile-contontent-value {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  color: #333;
+  background-color: #fafafa;
+  transition: all 0.3s ease-in-out;
+}
+
+.input:focus {
+  border-color: #6c63ff;
+  outline: none;
+  background-color: #fff;
+}
+
+/* Button styles */
+.profile-Button,
+.Save {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #8c603c;
+  background-color: #f0f0d0;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+  margin-top: 1rem;
+}
+
+.profile-Button:hover,
+.Save:hover {
+  background-color: #b39a86;
+}
+
+/* Disabled styles */
+input:disabled,
+button:disabled,
+.profile-content-unchangable .profile-contontent-value {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  .profile-content {
+    padding: 1rem;
+  }
+
+  .profile-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .profile-content-unchangable .profile-content,
+  .profile-content-changable .profile-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .profile-content p,
+  .profile-contontent-value {
+    font-size: 0.9rem;
+  }
+
+  .input {
+    padding: 0.5rem;
+  }
+
+  .profile-Button,
+  .Save {
+    width: 100%;
+    font-size: 1rem;
+  }
+}

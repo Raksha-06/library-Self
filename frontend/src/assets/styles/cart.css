@@ -1,0 +1,164 @@
+.card-description {
+  background-color: antiquewhite;
+  margin-bottom: 20px;
+  padding: 4px;
+  display: flex;
+  gap: 6px;
+}
+.cart-book-cards {
+  width: 54%;
+  /* height: 800px;
+  overflow: scroll; */
+}
+.cart-book-cards::-webkit-scrollbar {
+  display: none;
+}
+.card-description img {
+  width: 150px;
+  height: 200px;
+}
+.description-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.description-content-cart-actions {
+  background-color: antiquewhite;
+  display: flex;
+  flex-direction: column;
+  padding-right: 4px;
+  gap: 20px;
+}
+.description-content-cart-actions i {
+  background-color: antiquewhite;
+  color: #9b714e;
+  width: fit-content;
+}
+i.active-like {
+  color: rgb(245, 5, 5);
+}
+.description-content-cart-actions button {
+  color: rgb(25, 74, 235);
+  font-weight: 400;
+  background-color: #fdc293;
+  width: 200px;
+}
+.description-content .amount {
+  font-weight: 600;
+}
+.card-description .book-title {
+  font-weight: bold;
+}
+.card-description p {
+  font-family: 16px;
+}
+.cart-elements {
+  display: flex;
+}
+
+.payment-section {
+  background-color: antiquewhite;
+  width: 38%;
+  height: fit-content;
+  position: sticky;
+  left: 61%;
+}
+.rental-order-btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.rental-order-btn button {
+  color: #3f220b;
+  font-size: 20px;
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+  transition: border-bottom 0.3s ease;
+}
+
+.rental-order-btn button:hover {
+  background-color: antiquewhite;
+  border-bottom: 6px solid rgb(9, 10, 10);
+}
+.active-btn-payment {
+  border-bottom: 6px solid rgb(9, 10, 10);
+}
+.payment-section-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 200px;
+}
+.rental-order-btn button.active {
+  background-color: #d0e7ff;
+  border-bottom: 6px solid rgb(9, 10, 10);
+}
+.payment-section-cards-card {
+  background-color: #9b714e;
+  display: flex;
+  margin: 20px;
+  gap: 10%;
+  position: relative;
+}
+.payment-section-cards-card p {
+  font-size: 20px;
+}
+.payment-section-cards-card img {
+  width: 80px;
+}
+.delete-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.payment-card-amount-detail {
+  position: absolute;
+  bottom: 20px;
+  right: 10px;
+}
+
+.tempBook-input-div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2px;
+}
+.tempBook-input-div p {
+  padding-top: 20px;
+}
+.tempBook-input {
+  margin-top: 20px;
+  height: 30px;
+  width: 150px;
+}
+.tempBook-cal-val {
+  text-align: left;
+}
+.totals div {
+  background-color: #368ac6;
+}
+.totals {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 2px;
+}
+.totals div {
+  padding: 6px;
+}
+
+.btn-pay {
+  width: 100px;
+  float: right;
+  margin-right: 20px;
+}
+
+.blur {
+  filter: blur(0.4px);
+  opacity: 0.6;
+  /* pointer-events: none; */
+}
+.btn-inc-dec {
+  width: fit-content;
+  margin: 8px;
+}

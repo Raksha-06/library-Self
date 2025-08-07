@@ -1,0 +1,121 @@
+.body-udb {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.container-name {
+  position: relative;
+}
+
+.container-name a {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  text-decoration: underline;
+}
+.container-dir-row {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  overflow-x: auto;
+}
+.container-dir-row::-webkit-scrollbar {
+  display: none;
+}
+.container-dir-col-view-all {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.container-dir-col-view-all::-webkit-scrollbar {
+  display: none;
+}
+
+.cards-usd {
+  background-color: antiquewhite;
+  padding: 10px;
+  height: 250px;
+}
+
+/* Ensure p inside .cards inherits the background color */
+.description-footer p,
+.description-content p {
+  background-color: inherit;
+  color: #815e42;
+  font-weight: 300;
+  font-size: 20px;
+}
+
+.book-title {
+  font-weight: 50;
+}
+.highlight-content {
+  background-color: inherit;
+  color: #d50574;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+  background-color: inherit;
+}
+
+.description img {
+  width: 150px;
+  height: 200px;
+}
+.description {
+  /* background-color: inherit; */
+  display: flex;
+  flex-direction: row;
+}
+.description-content {
+  /* background-color: inherit; */
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  flex-wrap: wrap;
+}
+.description-footer {
+  /* background-color: inherit; */
+  display: flex;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.description-footer i {
+  /* background-color: inherit; */
+  color: #9b714e;
+}
+.description-footer-icon {
+  background-color: inherit;
+  display: flex;
+  gap: 20px;
+}
+i.active-like {
+  color: rgb(245, 5, 5);
+}
+
+i.active-cart {
+  color: rgb(7, 167, 7);
+}
+.author {
+  font-style: italic;
+  font-size: 18px;
+}
+
+.book-title,
+.author,
+.genre {
+  max-height: 50px;
+  overflow: hidden;
+}
+
+.header-text {
+  font-size: 24px;
+}
+
+.fas fa-times ft-icon delete-icon {
+  display: block;
+}
