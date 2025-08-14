@@ -1,10 +1,7 @@
 
 const dotenv = require("dotenv");
 dotenv.config({ path: "./config.env" });
-key= process.env.STRIPE_PUBLIC_KEY;
-keys= process.env.STRIPE_SEC_KEY;
-
-const stripe = require("stripe")(keys);
+///////
 //test
 const catchAsync = require("../utils/catchAsync");
 const AppError = require("../utils/ErrorHandler");

@@ -2,9 +2,7 @@
 const dotenv = require("dotenv");
 /////aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 // Load environment variables from config.env file
-dotenv.config({ path: "./config.env" });
-key= process.env.STRIPE_SEC_KEY;
-const stripe = require("stripe")(key);
+///////from pasete bookk
 const Book = require("../model/bookDetail");
 const catchAsync = require("../utils/catchAsync");
 const AppError = require("../utils/ErrorHandler");
