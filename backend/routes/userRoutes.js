@@ -44,6 +44,7 @@ router.get(
   userController.getInCartInRentalInorders
 );
 router.get("/getMyRentals",authController.protect,userController.getMyRentals);
+router.get("/getMyOrders",authController.protect,userController.getMyOrders);
 router.get("/pdf/:isbn",authController.protect,userController.getPdfByIsbn);
 
 module.exports = router;

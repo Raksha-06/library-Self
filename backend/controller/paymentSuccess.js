@@ -1,6 +1,11 @@
-const stripe = require("stripe")(
-  "sk_test_51QqwsbAGeV6F1Et8LXx8orVM17aIdx5r0PEC5PbWwUcxAR38kcQJ3CiEc9okk3323PYzAWoHVt8wBrwnIrvl1nfR00FNzG7gE8"
-);
+
+const dotenv = require("dotenv");
+dotenv.config({ path: "./config.env" });
+key= process.env.STRIPE_PUBLIC_KEY;
+keys= process.env.STRIPE_SEC_KEY;
+
+const stripe = require("stripe")(keys);
+//test
 const catchAsync = require("../utils/catchAsync");
 const AppError = require("../utils/ErrorHandler");
 const Book = require("../model/bookDetail");

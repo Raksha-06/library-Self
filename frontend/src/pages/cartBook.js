@@ -290,24 +290,8 @@ const location = useLocation();
 
 useEffect(() => {
   if (location.state?.reload) {
-    const fetchBooks = async () => {
-      try {
-        const response = await api.get("/books");
-        if (response.data && response.data.data.books) {
-          setBooks(response.data.data.books);
-        } else {
-          setBooks([]);
-        }
-      } catch (error) {
-        console.error("Error fetching books:", error);
-        setError(error);
-        setBooks([]);
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    fetchBooks(); // manually trigger the fetch
+    
+    // fetchBooks(); // manually trigger the feltch
     setSessionStorageUpdated((prev) => !prev); // trigger session reloads
   }
 }, [location.state?.reload]);
@@ -351,27 +335,27 @@ useEffect(() => {
     console.log("ftech data on revisit inrental, in order");
     console.log(forRentBooks);
     fetchSessionData();
-  }, sessionStorage.getItem('inRentals'));
+  }, [books]);
 
 
-  //rentls days//order days -cal amount
-  useEffect(() => {
-    if (forRentBooks.length > 0) {
-      forRentBooks.forEach((bookId) => {
-        handleDaysChange(bookId, 1);
-        console.log("Rentalling " + bookId);
-        console.log("rental days" + rentalDays);
-      });
-    }
+  // //rentls days//order days -cal amount
+  // useEffect(() => {
+  //   if (forRentBooks.length > 0) {
+  //     forRentBooks.forEach((bookId) => {
+  //       handleDaysChange(bookId, 1);
+  //       console.log("Rentalling " + bookId);
+  //       console.log("rental days" + rentalDays);
+  //     });
+  //   }
 
-    if (forOrderBooks.length > 0) {
-      forOrderBooks.forEach((bookId) => {
-        handleQuantityChange(bookId, 1);
-        console.log("ordered books" + bookId);
-        console.log("ordered qty" + orderQuantities);
-      });
-    }
-  }, [books,forOrderBooks,forRentBooks]);
+  //   if (forOrderBooks.length > 0) {
+  //     forOrderBooks.forEach((bookId) => {
+  //       handleQuantityChange(bookId, 1);
+  //       console.log("ordered books" + bookId);
+  //       console.log("ordered qty" + orderQuantities);
+  //     });
+  //   }
+  // }, [books,forOrderBooks,forRentBooks]);
 
 
 

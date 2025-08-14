@@ -103,19 +103,26 @@ const customerSchema = new mongoose.Schema({
       },
     },
   ],
+  // orders: [
+  //   {
+  //     bookId: {
+  //       type: mongoose.Schema.Types.ObjectId,
+  //       ref: bookDetail,
+  //       required: true,
+  //     },
+  //     orderId: {
+  //       type: mongoose.Schema.Types.ObjectId,
+  //       ref: orderDetail,
+  //       required: true,
+  //     },
+  //   },
+  // ],
   orders: [
     {
-      bookId: {
-        type: mongoose.Schema.Types.ObjectId,
-        ref: bookDetail,
-        required: true,
-      },
-      orderId: {
         type: mongoose.Schema.Types.ObjectId,
         ref: orderDetail,
         required: true,
       },
-    },
   ],
   pastHistoryRentals: [
     {

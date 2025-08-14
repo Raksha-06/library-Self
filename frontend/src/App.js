@@ -11,6 +11,7 @@ import PrivateRoute from "./assets/auth/privateRoute";
 import SearchMore from "./pages/searchMore";
 import Likes from "./pages/likedBook";
 import Rentals from "./pages/rentals";
+import Orders from "./pages/orders";
 import Cart from "./pages/cartBook";
 import BookDescription from "./components/bookDescription";
 import Payment from "./components/payment";
@@ -44,6 +45,10 @@ function App() {
           <Route
             path="/user/rentals"
             element={<PrivateRoute element={<Rentals/>} />}
+          />
+          <Route
+            path="/user/myOrders"
+            element={<PrivateRoute element={<Orders/>} />}
           />
           <Route
             path="/user/cart"

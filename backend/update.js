@@ -76,20 +76,40 @@ mongoose
 
 // updateTimestamps();
 const updateUser = async () => {
-  console.log("hi");
+  console.log("Starting orders migration...");
+
   try {
     const result = await userModel.updateMany(
-      {}, // Empty filter to apply the update to all documents
-      {
-        $set: {
-          inOrder: [],
-          inRental: [],
-        },
-      }
+      {}, // No filter — apply to all users
+      [
+        {
+          $set: {
+            orders: {
+              $map: {
+                input: "$orders",
+                as: "order",
+                in: {
+                  $cond: [
+                    { $and: [ { $ne: ["$$order", null] }, { $type: "$$order" }, { $gte: [{ $type: "$$order" }, "object"] } ] },
+                    "$$order.orderId",
+                    "$$order"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
     );
-    console.log(result);
+
+    console.log("✅ Migration complete:", result);
   } catch (err) {
-    console.log(err);
+    console.error("❌ Migration error:", err);
+  } finally {
+    await mongoose.disconnect();
+    console.log("🔌 Disconnected from MongoDB");
   }
 };
+
 updateUser();
+

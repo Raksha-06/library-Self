@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import api from "../services/api";
 import BookListRentals from "../components/rentalBook";
 import axios from "axios";
+import Layout from "../components/layout";
 
 const Rentals = () => {
   const [rentals, setRentals] = useState([]);
@@ -38,14 +39,19 @@ useEffect(() => {
   if (loading) return <div>Loading...</div>;
   if (error)
     return <div>Error: {error.message || "Unknown error occurred"}</div>;
+  
+return rentals.length === 0 ? (
+  <Layout>
+    <p>No rentals :(</p>
+  </Layout>
+) : (
+  <BookListRentals
+    books={rentals}
+    sectionClassName="container-dir-col-view-all"
+    isRentalSection={true}
+  />
+);
 
-  return (
-    <BookListRentals
-      books={rentals}
-      sectionClassName="container-dir-col-view-all"
-      isRentalSection={true}
-    />
-  );
 };
 
 export default Rentals;

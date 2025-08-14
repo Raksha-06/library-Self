@@ -5,6 +5,7 @@ const bookSchema = require("../model/bookDetail");
 const User = require("../model/userDataModel");
 const ratingModel = require("../model/ratingModel");
 const bookDetail = require("../model/bookDetail");
+const orderModel = require("../model/orderDetails");
 
 
 exports.getAllBooks = catchAsync(async (req, res, next) => {
@@ -259,6 +260,12 @@ exports.getMyRentals = catchAsync(async (req, res, next) => {
 
   // 2. Extract rental entries and book IDs
   const rentals = user.rentals;
+    if (!user || !rentals|| user.rentals.length === 0) {
+    return res.status(200).json({
+      success: true,
+      orders: []
+    });
+  }
   const bookIds = rentals.map(r => r.book); // array of ObjectId
 
   // 3. Fetch book details in one DB call
@@ -277,6 +284,41 @@ console.log(detailedRentals);
   res.status(200).json({
     success: true,
     rentals: detailedRentals
+  });
+});
+
+
+exports.getMyOrders = catchAsync(async (req, res, next) => {
+  const userId = req.user._id;
+  const user = await User.findById(userId);
+  const orders = user.orders;
+    if (!user || !user.orders || user.orders.length === 0) {
+    return res.status(200).json({
+      success: true,
+      orders: []
+    });
+  }
+  const bookIds = orders.map(o => o.bookId);
+  const orderIds = orders.map(o => o.orderId);
+  const books = await bookSchema.find({ _id: { $in: bookIds } });
+  const orderDetailsList = await orderModel.find({ _id: { $in: orderIds } });
+
+  const detailedOrders = orders.map(order => {
+   const book = books.find(b => b._id.toString() === order.bookId.toString());
+    const orderDetail = orderDetailsList.find(o => o._id.toString() === order.orderId.toString());
+
+        return {
+      // ...order, // already a plain object
+      book: book || null,
+      orderDetails: orderDetail || null
+    };
+  });
+
+console.log("hello",detailedOrders);
+  // 5. Send response
+  res.status(200).json({
+    success: true,
+    orders: detailedOrders
   });
 });
 

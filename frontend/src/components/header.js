@@ -113,7 +113,7 @@ const Header = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/myOrders">
+                <Link to="/user/myOrders">
                   <i className="fas fa-box"></i> My Orders
                 </Link>
               </li>
